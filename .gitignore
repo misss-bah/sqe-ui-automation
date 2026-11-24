@@ -38,3 +38,9 @@ nosetests.xml
 venv
 app.db
 microblog.log*
+
+venv/
+*.db
+reports/
+screenshots/
+__pycache__/
