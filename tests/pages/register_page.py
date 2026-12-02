@@ -1,0 +1,16 @@
+from selenium.webdriver.common.by import By
+from tests.pages.base_page import BasePage
+
+
+class RegisterPage(BasePage):
+    USERNAME_INPUT = (By.NAME, "username")
+    PASSWORD_INPUT = (By.NAME, "password")
+    SUBMIT_BUTTON = (By.CSS_SELECTOR, "form button[type='submit']")
+
+    def load(self):
+        return self.open("/register")
+
+    def register(self, username, password):
+        self.type_text(self.USERNAME_INPUT, username)
+        self.type_text(self.PASSWORD_INPUT, password)
+        self.click(self.SUBMIT_BUTTON)
