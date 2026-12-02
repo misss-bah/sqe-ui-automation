@@ -17,4 +17,4 @@ class LoginPage(BasePage):
     def login(self, username, password):
         self.type_text(self.USERNAME_INPUT, username)
         self.type_text(self.PASSWORD_INPUT, password)
-        self.click(self.SUBMIT_BUTTON)
+        self.click_and_wait_for_reload(self.SUBMIT_BUTTON)
